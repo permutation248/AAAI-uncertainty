@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Black">
+    <option name="sdkName" value="PGCL" />
+  </component>
+  <component name="ProjectRootManager" version="2" project-jdk-name="IB_3view_test" project-jdk-type="Python SDK" />
+</project>
